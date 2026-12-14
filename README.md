@@ -40,7 +40,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.6.0` (2026-10-27)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-14
 - **Assets in release**: 3
 
 ## Popularity
@@ -49,18 +49,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 99 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 0 · **Commits**: 180
+- **Releases**: 25 · **Merged PRs**: 100 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 0 · **Commits**: 181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 6 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-14 | 3 | 14 | 0 | 0 | 0 | 14 |
-| 90d | 2026-09-14 | 3 | 14 | 0 | 0 | 0 | 16 |
-| last180d | 2026-06-16 | 3 | 14 | 0 | 0 | 0 | 16 |
-| 360d | 2025-12-18 | 3 | 14 | 0 | 0 | 0 | 16 |
-| last720d | 2024-12-23 | 3 | 14 | 0 | 0 | 0 | 16 |
+| 30d | 2026-11-14 | 0 | 7 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-15 | 3 | 15 | 0 | 0 | 0 | 15 |
+| 90d | 2026-09-15 | 3 | 15 | 0 | 0 | 0 | 17 |
+| last180d | 2026-06-17 | 3 | 15 | 0 | 0 | 0 | 17 |
+| 360d | 2025-12-19 | 3 | 15 | 0 | 0 | 0 | 17 |
+| last720d | 2024-12-24 | 3 | 15 | 0 | 0 | 0 | 17 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for gitweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:29:04Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:06:59Z._
