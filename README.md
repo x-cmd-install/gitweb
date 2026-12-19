@@ -22,16 +22,6 @@ Total: **1,035** lines of code across **11** files in the top 5 languages.
 | Toml | 30 | 3 | 2 | 2 |
 | Markdown | 0 | 319 | 171 | 4 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.3 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/10 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/yoannfleurydev/gitweb>
@@ -55,12 +45,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 7 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-19 | 2 | 12 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-19 | 3 | 15 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-21 | 3 | 15 | 0 | 0 | 0 | 17 |
-| 360d | 2025-12-23 | 3 | 15 | 0 | 0 | 0 | 17 |
-| last720d | 2024-12-28 | 3 | 15 | 0 | 0 | 0 | 17 |
+| 30d | 2026-11-19 | 0 | 7 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-20 | 2 | 12 | 0 | 0 | 0 | 15 |
+| 90d | 2026-09-20 | 3 | 15 | 0 | 0 | 0 | 17 |
+| last180d | 2026-06-22 | 3 | 15 | 0 | 0 | 0 | 17 |
+| 360d | 2025-12-24 | 3 | 15 | 0 | 0 | 0 | 17 |
+| last720d | 2024-12-29 | 3 | 15 | 0 | 0 | 0 | 17 |
 
 ## Release assets
 
@@ -79,4 +69,4 @@ Install metadata for gitweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:07:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:58:11Z._
