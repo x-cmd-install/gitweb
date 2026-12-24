@@ -22,6 +22,16 @@ Total: **1,035** lines of code across **11** files in the top 5 languages.
 | Toml | 30 | 3 | 2 | 2 |
 | Markdown | 0 | 319 | 171 | 4 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.3 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/10 approved changesets -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/yoannfleurydev/gitweb>
@@ -39,18 +49,18 @@ Total: **1,035** lines of code across **11** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 100 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 0 · **Commits**: 181
+- **Releases**: 25 · **Merged PRs**: 100 · **Open PRs**: 1 · **Closed issues**: 14 · **Open issues**: 0 · **Commits**: 181
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-24 | 1 | 9 | 0 | 0 | 0 | 8 |
-| 90d | 2026-09-24 | 3 | 15 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-26 | 3 | 15 | 0 | 0 | 0 | 17 |
-| 360d | 2025-12-28 | 3 | 15 | 0 | 0 | 0 | 17 |
-| last720d | 2025-01-02 | 3 | 15 | 0 | 0 | 0 | 17 |
+| 30d | 2026-11-24 | 0 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-25 | 1 | 9 | 1 | 0 | 0 | 8 |
+| 90d | 2026-09-25 | 3 | 15 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-27 | 3 | 15 | 1 | 0 | 0 | 17 |
+| 360d | 2025-12-29 | 3 | 15 | 1 | 0 | 0 | 17 |
+| last720d | 2025-01-03 | 3 | 15 | 1 | 0 | 0 | 17 |
 
 ## Release assets
 
@@ -69,4 +79,4 @@ Install metadata for gitweb lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:51:58Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:04:40Z._
